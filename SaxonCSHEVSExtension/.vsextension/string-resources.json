@@ -1,0 +1,6 @@
+{
+  "SaxonCSHEVSExtension.SaxonCSHEVersionCommand.DisplayName": "SaxonCS-HE version",
+  "SaxonCSHEVSExtension.SaxonCSHEXsltAgainstXMLCommand.DisplayName": "SaxonCS-HE XSLT 3.0 against XML input",
+  "SaxonCSHEVSExtension.SaxonCSHEXsltStandaloneCommand.DisplayName": "SaxonCS-HE XSLT 3.0 standalone",
+  "SaxonCSHEVSExtension.SaxonCSHEXsltAgainstJSONCommand.DisplayName": "SaxonCS-HE XSLT 3.0 against JSON input"
+}
